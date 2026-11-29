@@ -1,10 +1,10 @@
-﻿# PSOC&trade; Control C3 MCU: emUSB-Device - HID generic application
+# PSOC&trade; Control C3 MCU: emUSB-Device - HID generic application
 
 This code example demonstrates the usage of the emUSB-Device middleware stack to configure the USB block in a supported Infineon MCU as a generic human interface device (HID), which takes help from an external HID software tool to send in the generic HID inputs which it then relays back.
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-ce242882-usb-device-hid-generic)
 
-[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDI4ODIiLCJTcGVjIE51bWJlciI6IjAwMi00Mjg4MiIsIkRvYyBUaXRsZSI6IlBTT0MmdHJhZGU7IENvbnRyb2wgQzMgTUNVOiBlbVVTQi1EZXZpY2UgLSBISUQgZ2VuZXJpYyBhcHBsaWNhdGlvbiIsInJpZCI6ImRhdmlkLnp1b0BpbmZpbmVvbi5jb20iLCJEb2MgdmVyc2lvbiI6IjEuMC4wIiwiRG9jIExhbmd1YWdlIjoiRW5nbGlzaCIsIkRvYyBEaXZpc2lvbiI6Ik1DRCIsIkRvYyBCVSI6IklDVyIsIkRvYyBGYW1pbHkiOiJQU09DIn0=)
+[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDI4ODIiLCJTcGVjIE51bWJlciI6IjAwMi00Mjg4MiIsIkRvYyBUaXRsZSI6IlBTT0MmdHJhZGU7IENvbnRyb2wgQzMgTUNVOiBlbVVTQi1EZXZpY2UgLSBISUQgZ2VuZXJpYyBhcHBsaWNhdGlvbiIsInJpZCI6ImRhdmlkLnp1b0BpbmZpbmVvbi5jb20iLCJEb2MgdmVyc2lvbiI6IjEuMC4xIiwiRG9jIExhbmd1YWdlIjoiRW5nbGlzaCIsIkRvYyBEaXZpc2lvbiI6Ik1DRCIsIkRvYyBCVSI6IklDVyIsIkRvYyBGYW1pbHkiOiJQU09DIn0=)
 
 
 ## Requirements
@@ -21,6 +21,8 @@ This code example demonstrates the usage of the emUSB-Device middleware stack to
 - GNU Arm&reg; Embedded Compiler v14.2.1 (`GCC_ARM`) – Default value of `TOOLCHAIN`
 - Arm&reg; Compiler v6.22 (`ARM`)
 - IAR C/C++ Compiler v9.50.2 (`IAR`)
+
+**Note:** For the IAR C/C++ Compiler and the Arm&reg; Cortex&reg;-M33 CPU, only the `softfp` and `hardfp` floating-point ABI variants are supported; `softfloat` is not supported. Use the `VFP_SELECT` make variable in the *Makefile* to select between `softfp` and `hardfp`.
 
 
 ## Supported kits (make variable 'TARGET')
@@ -298,6 +300,7 @@ Document title: *CE242882* - *PSOC&trade; Control C3 MCU: emUSB-Device - HID gen
  Version | Description of change
  ------- | ---------------------
  1.0.0   | New code example
+ 1.0.1   | Documentation update
 
 <br>
 
